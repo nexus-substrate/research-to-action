@@ -78,7 +78,7 @@ export const AnalyzeInputSchema = z.object({
 export const AnalyzeResponseSchema = z.object({
   focus: z.string(),
   success: z.boolean(),
-  analysis: z.unknown(),
+  analysis: z.unknown().optional(),
   recommendations: z.array(z.string()),
 });
 
